@@ -1,4 +1,4 @@
-<h1 align="center">Hey 👋 I'm Kay</h1>
+<h1 align="center">Kay</h1>
 <h3 align="center">Physics student • Future particle physicist</h3>
 <h4 align="center"><i>just a guy who loves coding and likes low level stuff</i></h4>
 
