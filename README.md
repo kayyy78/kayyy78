@@ -22,5 +22,4 @@
 - Memory Allocators
 - Low-level programming
 - Compilers
-- Mathematical thinking
 - Physics simulations
